@@ -1,0 +1,22 @@
+[
+    "gender",
+    "SeniorCitizen",
+    "Partner",
+    "Dependents",
+    "tenure",
+    "PaperlessBilling",
+    "MonthlyCharges",
+    "TotalCharges",
+    "AdditionalServiceCount",
+    "MultipleLines_No",
+    "InternetService_Fiber optic",
+    "OnlineSecurity_No",
+    "OnlineBackup_No",
+    "DeviceProtection_No",
+    "TechSupport_No",
+    "StreamingMovies_Yes",
+    "Contract_Month-to-month",
+    "Contract_Two year",
+    "PaymentMethod_Bank transfer (automatic)",
+    "PaymentMethod_Electronic check"
+]
