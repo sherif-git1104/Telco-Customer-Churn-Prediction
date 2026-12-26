@@ -1,5 +1,25 @@
+# CatBoost training files
 catboost_info/
+
+# Jupyter Notebook temporary files
 .ipynb_checkpoints/
+
+# Python cache files
 __pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
 .venv/
 venv/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# VS Code workspace settings
+.vscode/
